@@ -72,7 +72,7 @@ Clip (legal name Payclip) is a Mexico City-based fintech and SMB acquirer often 
 
 Everything profiled for Clip is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/clip/](https://apis.io/providers/clip/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (7)
 
 - [Clip Checkout Redirect API](https://apis.io/apis/clip/clip-checkout-redirect-api/) — Hosted checkout flow that redirects shoppers to a Clip-hosted payment page to capture card data and complete the charge. Returns the authorized payment back…
 - [Clip Checkout Transparente API](https://apis.io/apis/clip/clip-checkout-transparente-api/) — Server-side payment processing that tokenizes card data via the Card Token API and charges through the Payments API while keeping the checkout experience…
@@ -80,10 +80,32 @@ Everything profiled for Clip is published on APIs.io rather than in this reposit
 - [Clip Deposits API](https://apis.io/apis/clip/clip-deposits-api/) — Retrieve detailed deposit reports and deposit summaries for the merchant's Clip Cuenta over a date window (up to 90 days). Use to reconcile payouts to the…
 - [Clip Refunds API](https://apis.io/apis/clip/clip-refunds-api/) — Create full or partial refunds against previously approved Clip payments and query refund status. Supports both Checkout and PinPad sourced transactions.
 - [Clip PinPad API](https://apis.io/apis/clip/clip-pinpad-api/) — Drive a Clip PinPad device (fixed, high-volume terminal) from a merchant's own POS software — initiate card-present sales, query device status, capture…
+- [Clip API](https://apis.io/apis/clip/clip-api/) — Clip API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-08); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [GetV2CheckoutPaymentrequestidResponse](https://apis.io/schemas/clip/clip-get-v2-checkout-paymentrequestid-response/)
+- [PostF2FPinpadV1PaymentRequest](https://apis.io/schemas/clip/clip-post-f2-fpinpad-v1-payment-request/)
+- [PostV2CheckoutRequest](https://apis.io/schemas/clip/clip-post-v2-checkout-request/)
+- [PostV2CheckoutResponse](https://apis.io/schemas/clip/clip-post-v2-checkout-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Clip Context](https://apis.io/jsonld/clip/clip-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Clip API Rules](https://apis.io/rules/clip/clip-rules/)
 
 #### Security (1)
 
